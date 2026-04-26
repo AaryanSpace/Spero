@@ -1,0 +1,54 @@
+/* ====================================================
+   SOREN BROWSER - Global Style Overrides (style.css)
+   ==================================================== */
+
+/* Scrollbar Styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(233, 30, 140, 0.4); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(233, 30, 140, 0.7); }
+
+/* Selection Color */
+::selection { background: rgba(233, 30, 140, 0.2); color: #1e293b; }
+
+/* Focus Ring */
+:focus-visible { outline: 2px solid rgba(233, 30, 140, 0.5); outline-offset: 2px; }
+
+/* Smooth scrolling everywhere */
+html { scroll-behavior: smooth; }
+
+/* Prevent text select on interactive elements */
+button, .tab-item, .shortcut-card, .feat-card { user-select: none; }
+
+/* Loading animation for iframes */
+.browser-frame:not(.active) { background: transparent; }
+
+/* Tabs bar scrollbar hide */
+.tabs-bar::-webkit-scrollbar { height: 0; }
+
+/* Bottom bar live text pulse when active */
+.mic-indicator.active-voice {
+    background: #e91e8c !important;
+    animation: mic-pulse 1s infinite !important;
+}
+
+@keyframes mic-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.6; }
+}
+
+/* Gesture label animation */
+#gesture-label {
+    animation: gesture-pop 0.3s ease;
+}
+
+@keyframes gesture-pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Print: hide browser chrome */
+@media print {
+    .top-bar, .tabs-bar, .bottom-bar { display: none !important; }
+    .browser-area { height: 100vh !important; margin: 0 !important; }
+}
