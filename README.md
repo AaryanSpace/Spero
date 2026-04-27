@@ -1,5 +1,5 @@
 # 🌟 SPERO BROWSER
-### AI-Powered Touchless Web Browser | Capstone Project
+### AI-Powered Touchless Web Browser
 **Browser:** Spero | **AI Assistant:** Kibo | **Wake Words:** "Hey Kibo", "OK Kibo", "Hi Kibo"
 
 ---
